@@ -1,6 +1,5 @@
 """
-Baixa automaticamente o dataset Olist
-e copia os CSVs necessários para data/raw.
+Baixa automaticamente o dataset Olist e copia os CSVs necessários para data/raw.
 
 Uso:
 

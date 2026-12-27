@@ -6,7 +6,7 @@ logs/
 .venv/
 
 # banco vetorial
-data/vector_db/
+data/chromadb/
 
 # cache
 __pycache__/
@@ -14,3 +14,6 @@ __pycache__/
 
 # variáveis
 .env
+
+codigo_completo_grupo1.txt
+exportar_codigo.py

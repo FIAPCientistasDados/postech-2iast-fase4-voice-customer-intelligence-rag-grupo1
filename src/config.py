@@ -11,11 +11,9 @@ import os
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
-DATA_DIR = ROOT_DIR / "data"
-
-DADOS_BRUTOS = DATA_DIR / "raw"
-DADOS_PROCESSADOS = DATA_DIR / "processed"
-VECTOR_DB_DIR = DATA_DIR / "vector_db"
+DADOS_BRUTOS = ROOT_DIR / "data" / "raw"
+DADOS_PROCESSADOS = ROOT_DIR / "data" / "processed"
+CHROMA_DIR = ROOT_DIR / "data" / "chromadb"
 
 LOGS_DIR = ROOT_DIR / "logs"
 
@@ -131,10 +129,9 @@ APP_SUBTITLE = (
 # ==================================================
 
 for pasta in [
-    DATA_DIR,
     DADOS_BRUTOS,
     DADOS_PROCESSADOS,
-    VECTOR_DB_DIR,
+    CHROMA_DIR,
     LOGS_DIR,
 ]:
     pasta.mkdir(
