@@ -4,8 +4,6 @@
 
 ✅ Célia Maria Tomitsuka - RM374490
 
-✅ Nelson da Silva Paz - RM374983
-
 ✅ Nelson Toshikazu Yamamoto - RM374494
 
 ---
