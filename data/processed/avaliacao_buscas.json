@@ -1,0 +1,606 @@
+[
+  {
+    "pergunta": "Quais clientes reclamaram de atraso na entrega?",
+    "tempo_segundos": 112.23994483299612,
+    "resultados": [
+      {
+        "review_id": "4966a0af44d9ad8f87d9263c8bacc9dc",
+        "documento": "Nota: 1\nCategorias: beleza_saude\nAno da compra: 2017\nEntrega: atrasada\nDiferença entrega-prevista (dias): 6\nComentário: Falta de compromisso com o cliente. O meu produto nunca chegou apesar das minhas reclamações.",
+        "metadados": {
+          "quantidade_produtos": 1,
+          "ano_compra": 2017,
+          "review_score": 1,
+          "quantidade_pedidos": 1,
+          "status_entrega": "atrasada",
+          "atraso_dias": 6.0,
+          "order_status": "delivered"
+        },
+        "distancia": 0.2913553714752197
+      },
+      {
+        "review_id": "f36a27bdb5dd36480261e320e33cefd8",
+        "documento": "Nota: 1\nCategorias: beleza_saude\nAno da compra: 2017\nEntrega: atrasada\nDiferença entrega-prevista (dias): 6\nComentário: Estou muito descontente. Sempre comprei com vocês. Antes não tinha problema com a entrega. Desta vez além de não entregarem, eu nem sei o que aconteceu. Não tem nenhuma informação no rastreamento.",
+        "metadados": {
+          "quantidade_pedidos": 1,
+          "review_score": 1,
+          "quantidade_produtos": 1,
+          "status_entrega": "atrasada",
+          "ano_compra": 2017,
+          "order_status": "delivered",
+          "atraso_dias": 6.0
+        },
+        "distancia": 0.29355645179748535
+      },
+      {
+        "review_id": "7aede1bea00d886abe191a9dbed01d41",
+        "documento": "Nota: 1\nCategorias: climatizacao\nAno da compra: 2018\nEntrega: atrasada\nDiferença entrega-prevista (dias): 13\nComentário: Falta de respeito. Até agora não recebi meu produto e nem os correios receberam para fazerem a entrega, uma vergonha que está me trazendo muitos trastornos.",
+        "metadados": {
+          "atraso_dias": 13.0,
+          "ano_compra": 2018,
+          "quantidade_produtos": 1,
+          "status_entrega": "atrasada",
+          "quantidade_pedidos": 1,
+          "review_score": 1,
+          "order_status": "delivered"
+        },
+        "distancia": 0.295698344707489
+      },
+      {
+        "review_id": "348bb52140cb8ab0a2ff4df1e38595b3",
+        "documento": "Nota: 1\nCategorias: informatica_acessorios\nAno da compra: 2018\nEntrega: atrasada\nDiferença entrega-prevista (dias): 7\nComentário: Ja enviei varios emails reclamando sobre a entrega do produto e n me respondem",
+        "metadados": {
+          "status_entrega": "atrasada",
+          "atraso_dias": 7.0,
+          "quantidade_pedidos": 1,
+          "quantidade_produtos": 1,
+          "ano_compra": 2018,
+          "review_score": 1,
+          "order_status": "delivered"
+        },
+        "distancia": 0.29757755994796753
+      },
+      {
+        "review_id": "23ee6bc2492808dca0e807e131ec9aeb",
+        "documento": "Nota: 1\nCategorias: utilidades_domesticas\nAno da compra: 2017\nEntrega: atrasada\nDiferença entrega-prevista (dias): 152\nComentário: são muito mal para atener os seus clientes, não entregam a mercadoria no prazo.",
+        "metadados": {
+          "ano_compra": 2017,
+          "review_score": 1,
+          "order_status": "delivered",
+          "atraso_dias": 152.0,
+          "quantidade_produtos": 1,
+          "status_entrega": "atrasada",
+          "quantidade_pedidos": 1
+        },
+        "distancia": 0.2982274293899536
+      }
+    ]
+  },
+  {
+    "pergunta": "Quais avaliações mencionam produtos defeituosos?",
+    "tempo_segundos": 2.772602386001381,
+    "resultados": [
+      {
+        "review_id": "5702abbffd4c509607aaf228d528a1f2",
+        "documento": "Nota: 1\nCategorias: automotivo\nAno da compra: 2018\nEntrega: no prazo\nDiferença entrega-prevista (dias): -11\nComentário: Produto defeituoso. Quando fiz a compra, solicitei o cancelamento pq comprei o produto errado, mas mesmo assim foi entregue. Resolvi então ficar com ele mesmo assim, MAS NÃO FUNCIONA",
+        "metadados": {
+          "ano_compra": 2018,
+          "quantidade_produtos": 1,
+          "review_score": 1,
+          "status_entrega": "no prazo",
+          "order_status": "delivered",
+          "quantidade_pedidos": 1,
+          "atraso_dias": -11.0
+        },
+        "distancia": 0.3970463275909424
+      },
+      {
+        "review_id": "38293117d9b01208d05a0cc29a90ad08",
+        "documento": "Nota: 1\nCategorias: alimentos\nAno da compra: 2018\nEntrega: no prazo\nDiferença entrega-prevista (dias): -15\nComentário: Produto entregue danifica. O produto foi entregue quebrado. nem foi preciso abrir a embalagem para perceber que o mesmo nao foi embalado corretamente",
+        "metadados": {
+          "status_entrega": "no prazo",
+          "quantidade_produtos": 1,
+          "review_score": 1,
+          "order_status": "delivered",
+          "atraso_dias": -15.0,
+          "quantidade_pedidos": 1,
+          "ano_compra": 2018
+        },
+        "distancia": 0.4155099391937256
+      },
+      {
+        "review_id": "6212a5aff5c82a4018f6aeed6e65e510",
+        "documento": "Nota: 3\nCategorias: não informadas\nAno da compra: 2018\nEntrega: no prazo\nDiferença entrega-prevista (dias): -13\nComentário: Produto com vários problemas de acabamento. Mal Feito!!!",
+        "metadados": {
+          "review_score": 3,
+          "quantidade_produtos": 1,
+          "atraso_dias": -13.0,
+          "status_entrega": "no prazo",
+          "order_status": "delivered",
+          "quantidade_pedidos": 1,
+          "ano_compra": 2018
+        },
+        "distancia": 0.4159620404243469
+      },
+      {
+        "review_id": "76a05a18309209104d2ce7e4ef05e362",
+        "documento": "Nota: 1\nCategorias: moveis_escritorio\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -17\nComentário: O produto veio repleto de avarias e as peças não se encaixam devidamente, o que foi constatado por montador profissional. A qualidade também não é a indicada. Lastimável!",
+        "metadados": {
+          "quantidade_produtos": 1,
+          "quantidade_pedidos": 1,
+          "order_status": "delivered",
+          "review_score": 1,
+          "status_entrega": "no prazo",
+          "atraso_dias": -17.0,
+          "ano_compra": 2017
+        },
+        "distancia": 0.41802990436553955
+      },
+      {
+        "review_id": "b626ff0ed969dda94220f14c1cce36e5",
+        "documento": "Nota: 1\nCategorias: eletroportateis\nAno da compra: 2018\nEntrega: no prazo\nDiferença entrega-prevista (dias): -13\nComentário: Produto com defeito. Comprei uma balança porém veio estragada, troquei as pilhas e ela mesmo assim não funciona, fiz a solicitação de devolução no mesmo dia, e até hoje nem o site nem a loja me retornou com uma posição.",
+        "metadados": {
+          "quantidade_produtos": 1,
+          "review_score": 1,
+          "quantidade_pedidos": 1,
+          "status_entrega": "no prazo",
+          "ano_compra": 2018,
+          "atraso_dias": -13.0,
+          "order_status": "delivered"
+        },
+        "distancia": 0.41868269443511963
+      }
+    ]
+  },
+  {
+    "pergunta": "Quais clientes elogiaram a entrega rápida?",
+    "tempo_segundos": 1.274376929999562,
+    "resultados": [
+      {
+        "review_id": "68b49cfcd9420c6ad09af97ea8268e7c",
+        "documento": "Nota: 4\nCategorias: eletronicos\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -12\nComentário: Loja rápida na entrega. Só houve um incidente pelo fato de não vim o produto escolhido e sim um similar.",
+        "metadados": {
+          "quantidade_produtos": 3,
+          "atraso_dias": -12.0,
+          "status_entrega": "no prazo",
+          "order_status": "delivered",
+          "review_score": 4,
+          "ano_compra": 2017,
+          "quantidade_pedidos": 1
+        },
+        "distancia": 0.34751611948013306
+      },
+      {
+        "review_id": "4e7e5936bceb1a1f83a9eb3c00b5e162",
+        "documento": "Nota: 5\nCategorias: alimentos\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -15\nComentário: Gostei muito entrega rápida, parabéns baratheon...",
+        "metadados": {
+          "quantidade_pedidos": 1,
+          "order_status": "delivered",
+          "atraso_dias": -15.0,
+          "quantidade_produtos": 1,
+          "status_entrega": "no prazo",
+          "ano_compra": 2017,
+          "review_score": 5
+        },
+        "distancia": 0.34766697883605957
+      },
+      {
+        "review_id": "4ebd94e5936c7f44247506f1d1558d9c",
+        "documento": "Nota: 4\nCategorias: alimentos\nAno da compra: 2018\nEntrega: no prazo\nDiferença entrega-prevista (dias): -13\nComentário: Chegou super rapido. Chegou super rápido e bem embalado. Recomendo!",
+        "metadados": {
+          "quantidade_produtos": 1,
+          "atraso_dias": -13.0,
+          "quantidade_pedidos": 1,
+          "status_entrega": "no prazo",
+          "order_status": "delivered",
+          "ano_compra": 2018,
+          "review_score": 4
+        },
+        "distancia": 0.34968382120132446
+      },
+      {
+        "review_id": "9e7e0ab92a801a5701d9dcdc323f24bf",
+        "documento": "Nota: 5\nCategorias: cool_stuff\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -18\nComentário: Super ágil na entrega e produto de qualidade.",
+        "metadados": {
+          "atraso_dias": -18.0,
+          "quantidade_pedidos": 1,
+          "review_score": 5,
+          "order_status": "delivered",
+          "ano_compra": 2017,
+          "quantidade_produtos": 1,
+          "status_entrega": "no prazo"
+        },
+        "distancia": 0.3505787253379822
+      },
+      {
+        "review_id": "1132c09339698963ce816678bc71fbb9",
+        "documento": "Nota: 5\nCategorias: cool_stuff\nAno da compra: 2018\nEntrega: no prazo\nDiferença entrega-prevista (dias): -14\nComentário: Serviço muito ágil, fácil de navegar no site e entrega antes do prazo indicado.",
+        "metadados": {
+          "quantidade_produtos": 1,
+          "atraso_dias": -14.0,
+          "quantidade_pedidos": 1,
+          "order_status": "delivered",
+          "status_entrega": "no prazo",
+          "review_score": 5,
+          "ano_compra": 2018
+        },
+        "distancia": 0.35059452056884766
+      }
+    ]
+  },
+  {
+    "pergunta": "Quais consumidores receberam produtos diferentes?",
+    "tempo_segundos": 0.8778575209944393,
+    "resultados": [
+      {
+        "review_id": "f58e101a608c58feec03f4c4da4b40f2",
+        "documento": "Nota: 1\nCategorias: agro_industria_e_comercio\nAno da compra: 2018\nEntrega: no prazo\nDiferença entrega-prevista (dias): -8\nComentário: Vende e entrega outro. O produto que comprei, foi o da foto... o que foi entregue foi completamente diferente, da marca da empresa que forneceu... comprei cartão Henry, não cartão Evolution...",
+        "metadados": {
+          "quantidade_produtos": 1,
+          "quantidade_pedidos": 1,
+          "order_status": "delivered",
+          "ano_compra": 2018,
+          "review_score": 1,
+          "status_entrega": "no prazo",
+          "atraso_dias": -8.0
+        },
+        "distancia": 0.370198130607605
+      },
+      {
+        "review_id": "1094606b4d6ef97ac40a3878bc96e609",
+        "documento": "Nota: 1\nCategorias: beleza_saude\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -8\nComentário: Comprei um produto na promoção e me mandaram outro produto mais barato e com sabor diferente do pedido.",
+        "metadados": {
+          "quantidade_pedidos": 1,
+          "atraso_dias": -8.0,
+          "ano_compra": 2017,
+          "quantidade_produtos": 1,
+          "review_score": 1,
+          "order_status": "delivered",
+          "status_entrega": "no prazo"
+        },
+        "distancia": 0.3713564872741699
+      },
+      {
+        "review_id": "8a90511249a72061a421c9bbb7a6f45f",
+        "documento": "Nota: 1\nCategorias: beleza_saude\nAno da compra: 2018\nEntrega: cancelada\nDiferença entrega-prevista (dias): não informado\nComentário: Recebi produto diferente. Recebi um produto diferente do que pedi e não estou sendo assistida quanto a isso !",
+        "metadados": {
+          "quantidade_pedidos": 2,
+          "ano_compra": 2018,
+          "status_entrega": "cancelada",
+          "order_status": "canceled, delivered",
+          "quantidade_produtos": 1,
+          "review_score": 1
+        },
+        "distancia": 0.3718068599700928
+      },
+      {
+        "review_id": "fbf6d0b4d03170bf5cf4c0fdc0705364",
+        "documento": "Nota: 1\nCategorias: beleza_saude\nAno da compra: 2018\nEntrega: no prazo\nDiferença entrega-prevista (dias): -14\nComentário: Comprei um produto e entregaram outro difetente do que pedi..... E mais solicitei a devolucao ou troca e ate agora nada.... Estam se fazendo de dezentendidos... E fazer pouco caso do cliente ne..",
+        "metadados": {
+          "quantidade_pedidos": 1,
+          "atraso_dias": -14.0,
+          "review_score": 1,
+          "status_entrega": "no prazo",
+          "ano_compra": 2018,
+          "order_status": "delivered",
+          "quantidade_produtos": 1
+        },
+        "distancia": 0.37502193450927734
+      },
+      {
+        "review_id": "550abda514bc282356bb790af8551530",
+        "documento": "Nota: 1\nCategorias: eletronicos\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -21\nComentário: Comprei um produto e recebi outro totalmente diferente. Estou tentando a ressarcimento há dois dias e sem sucesso.",
+        "metadados": {
+          "atraso_dias": -21.0,
+          "review_score": 1,
+          "quantidade_pedidos": 1,
+          "order_status": "delivered",
+          "ano_compra": 2017,
+          "quantidade_produtos": 1,
+          "status_entrega": "no prazo"
+        },
+        "distancia": 0.3771909475326538
+      }
+    ]
+  },
+  {
+    "pergunta": "Quais clientes reclamaram da qualidade do produto?",
+    "tempo_segundos": 0.9716307900016545,
+    "resultados": [
+      {
+        "review_id": "2f11cc8813b9d8cfbba24a42f55b6bf0",
+        "documento": "Nota: 4\nCategorias: beleza_saude\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -5\nComentário: Só uma crítica, o site saiu do ar a parte dos pedidos e não pude rastrea-lo. Site muito ruim nessa parte. E na central não tem como reclamar sem o número do pedido, ou seja, sem comunicação, só espera",
+        "metadados": {
+          "review_score": 4,
+          "order_status": "delivered",
+          "quantidade_pedidos": 1,
+          "atraso_dias": -5.0,
+          "ano_compra": 2017,
+          "quantidade_produtos": 1,
+          "status_entrega": "no prazo"
+        },
+        "distancia": 0.35696709156036377
+      },
+      {
+        "review_id": "6fe49223fa2ccf25f9e1e7eab5e6c187",
+        "documento": "Nota: 3\nCategorias: beleza_saude\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -20\nComentário: Produto muito barulhento e a velocidade dele ocila muito e trava tb Nao recomendo ou o meu veio com defeito",
+        "metadados": {
+          "quantidade_pedidos": 1,
+          "atraso_dias": -20.0,
+          "review_score": 3,
+          "status_entrega": "no prazo",
+          "order_status": "delivered",
+          "quantidade_produtos": 1,
+          "ano_compra": 2017
+        },
+        "distancia": 0.37016892433166504
+      },
+      {
+        "review_id": "04af44743e07fabb50902c1b7cb43f74",
+        "documento": "Nota: 3\nCategorias: beleza_saude\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -17\nComentário: O produto é ruim, não funciona e não firma adequadamente na cabeça, sai facilmente durante a noite",
+        "metadados": {
+          "review_score": 3,
+          "ano_compra": 2017,
+          "atraso_dias": -17.0,
+          "order_status": "delivered",
+          "quantidade_produtos": 1,
+          "status_entrega": "no prazo",
+          "quantidade_pedidos": 1
+        },
+        "distancia": 0.37565672397613525
+      },
+      {
+        "review_id": "bed8abae57e520601dd6b1b68415e415",
+        "documento": "Nota: 1\nCategorias: beleza_saude\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -7\nComentário: produto nao é o q eu queria, nao tem selo do imetro e nao é original, nao gostei mesmo, arrependido",
+        "metadados": {
+          "quantidade_produtos": 1,
+          "order_status": "delivered",
+          "status_entrega": "no prazo",
+          "atraso_dias": -7.0,
+          "ano_compra": 2017,
+          "review_score": 1,
+          "quantidade_pedidos": 1
+        },
+        "distancia": 0.37607282400131226
+      },
+      {
+        "review_id": "cc81d0cb0c61a68af832fa0fac2c9d5b",
+        "documento": "Nota: 1\nCategorias: beleza_saude\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -9\nComentário: Péssima qualidade ! Esperava por algo melhor, Mais pelo preço também enfim .... Não gostei muito Não veio riscada apareceria de velha, sei lá , estranho ....",
+        "metadados": {
+          "ano_compra": 2017,
+          "status_entrega": "no prazo",
+          "atraso_dias": -9.0,
+          "quantidade_pedidos": 1,
+          "review_score": 1,
+          "order_status": "delivered",
+          "quantidade_produtos": 1
+        },
+        "distancia": 0.3765294551849365
+      }
+    ]
+  },
+  {
+    "pergunta": "Quais avaliações demonstram satisfação com a compra?",
+    "tempo_segundos": 1.0636214090045542,
+    "resultados": [
+      {
+        "review_id": "135802c074dca49069be0823165c2b37",
+        "documento": "Nota: 5\nCategorias: utilidades_domesticas\nAno da compra: 2018\nEntrega: no prazo\nDiferença entrega-prevista (dias): -18\nComentário: Satisfeito. Tudo 100% desde o Pedido até a Entrega e a Qualidade, Satisfeito, RECOMENDO...",
+        "metadados": {
+          "ano_compra": 2018,
+          "status_entrega": "no prazo",
+          "quantidade_produtos": 1,
+          "review_score": 5,
+          "order_status": "delivered",
+          "quantidade_pedidos": 1,
+          "atraso_dias": -18.0
+        },
+        "distancia": 0.3843916654586792
+      },
+      {
+        "review_id": "163c70c70ba27693a740c39a2153bd5d",
+        "documento": "Nota: 5\nCategorias: market_place\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -11\nComentário: Eu recomendo. Fiquei satisfeita.",
+        "metadados": {
+          "quantidade_produtos": 1,
+          "quantidade_pedidos": 1,
+          "ano_compra": 2017,
+          "atraso_dias": -11.0,
+          "status_entrega": "no prazo",
+          "order_status": "delivered",
+          "review_score": 5
+        },
+        "distancia": 0.38708722591400146
+      },
+      {
+        "review_id": "0b76f241983965280ebb27df2b5ce132",
+        "documento": "Nota: 5\nCategorias: eletronicos\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -22\nComentário: Gostei to Satisfeito com a loja e o Produto",
+        "metadados": {
+          "review_score": 5,
+          "ano_compra": 2017,
+          "status_entrega": "no prazo",
+          "atraso_dias": -22.0,
+          "quantidade_produtos": 3,
+          "order_status": "delivered",
+          "quantidade_pedidos": 1
+        },
+        "distancia": 0.3882344365119934
+      },
+      {
+        "review_id": "ff917b12bef2336777ef8034f44d927c",
+        "documento": "Nota: 4\nCategorias: eletronicos\nAno da compra: 2018\nEntrega: no prazo\nDiferença entrega-prevista (dias): -6\nComentário: recomendo. Foi uma experiência sem nenhum fato negativo.",
+        "metadados": {
+          "quantidade_produtos": 1,
+          "order_status": "delivered",
+          "quantidade_pedidos": 1,
+          "review_score": 4,
+          "status_entrega": "no prazo",
+          "ano_compra": 2018,
+          "atraso_dias": -6.0
+        },
+        "distancia": 0.3882980942726135
+      },
+      {
+        "review_id": "89ab0540a2154f8d14ba058fdfdc0c72",
+        "documento": "Nota: 5\nCategorias: eletrodomesticos\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -11\nComentário: Satisfeito com tudo.",
+        "metadados": {
+          "order_status": "delivered",
+          "quantidade_produtos": 1,
+          "ano_compra": 2017,
+          "atraso_dias": -11.0,
+          "status_entrega": "no prazo",
+          "review_score": 5,
+          "quantidade_pedidos": 1
+        },
+        "distancia": 0.38857609033584595
+      }
+    ]
+  },
+  {
+    "pergunta": "Quais clientes tiveram problemas com o transporte?",
+    "tempo_segundos": 1.8062019680000958,
+    "resultados": [
+      {
+        "review_id": "dec47f96432fc0ade5e0c1d1c50fa157",
+        "documento": "Nota: 1\nCategorias: utilidades_domesticas\nAno da compra: 2018\nEntrega: não entregue\nDiferença entrega-prevista (dias): não informado\nComentário: Não recebi meu produto. Empresas que trabalham com correios tem um grande descaso com seus clientes, pois esta \"transportadora\" não tem respeito com ninguém.",
+        "metadados": {
+          "order_status": "shipped",
+          "quantidade_pedidos": 1,
+          "status_entrega": "não entregue",
+          "ano_compra": 2018,
+          "quantidade_produtos": 1,
+          "review_score": 1
+        },
+        "distancia": 0.4042356610298157
+      },
+      {
+        "review_id": "191aaef2c47fa5c4d3b3209c9d4e1029",
+        "documento": "Nota: 1\nCategorias: malas_acessorios\nAno da compra: 2018\nEntrega: atrasada\nDiferença entrega-prevista (dias): 16\nComentário: Senhores é lamentável que a targaryen trate os clientes das lojas lannister com esse descaso, Não tenho um num de telefone para reclamar, enviei e-mail, não obtive resposta. totalmente insatisfeita.",
+        "metadados": {
+          "quantidade_produtos": 1,
+          "review_score": 1,
+          "atraso_dias": 16.0,
+          "order_status": "delivered",
+          "ano_compra": 2018,
+          "status_entrega": "atrasada",
+          "quantidade_pedidos": 1
+        },
+        "distancia": 0.41349536180496216
+      },
+      {
+        "review_id": "65a7eb0d21c32eef818d59271c762543",
+        "documento": "Nota: 1\nCategorias: moveis_decoracao\nAno da compra: 2017\nEntrega: atrasada\nDiferença entrega-prevista (dias): 31\nComentário: Sempre compro no lannister.com, porém dessa vez tive uma experiência ruim, já passou o prazo de entrega e eu não recebi minhas poltronas além de ter pago um frete abusivo",
+        "metadados": {
+          "status_entrega": "atrasada",
+          "ano_compra": 2017,
+          "order_status": "delivered",
+          "quantidade_pedidos": 1,
+          "atraso_dias": 31.0,
+          "review_score": 1,
+          "quantidade_produtos": 2
+        },
+        "distancia": 0.41485053300857544
+      },
+      {
+        "review_id": "23ee6bc2492808dca0e807e131ec9aeb",
+        "documento": "Nota: 1\nCategorias: utilidades_domesticas\nAno da compra: 2017\nEntrega: atrasada\nDiferença entrega-prevista (dias): 152\nComentário: são muito mal para atener os seus clientes, não entregam a mercadoria no prazo.",
+        "metadados": {
+          "status_entrega": "atrasada",
+          "quantidade_produtos": 1,
+          "atraso_dias": 152.0,
+          "order_status": "delivered",
+          "review_score": 1,
+          "ano_compra": 2017,
+          "quantidade_pedidos": 1
+        },
+        "distancia": 0.4178595542907715
+      },
+      {
+        "review_id": "7eea25473fe0e36020bbce5d3bf841f4",
+        "documento": "Nota: 1\nCategorias: telefonia\nAno da compra: 2017\nEntrega: no prazo\nDiferença entrega-prevista (dias): -8\nComentário: Fui taxado com frete e o produto não foi entregue por transportadora, foi enviado para o correio e o mesmo não está entregue na região que moro em nenhum bairro.",
+        "metadados": {
+          "atraso_dias": -8.0,
+          "ano_compra": 2017,
+          "order_status": "delivered",
+          "quantidade_produtos": 1,
+          "quantidade_pedidos": 1,
+          "status_entrega": "no prazo",
+          "review_score": 1
+        },
+        "distancia": 0.4184054136276245
+      }
+    ]
+  },
+  {
+    "pergunta": "Quais avaliações mencionam produtos que não chegaram?",
+    "tempo_segundos": 1.7452527499990538,
+    "resultados": [
+      {
+        "review_id": "4966a0af44d9ad8f87d9263c8bacc9dc",
+        "documento": "Nota: 1\nCategorias: beleza_saude\nAno da compra: 2017\nEntrega: atrasada\nDiferença entrega-prevista (dias): 6\nComentário: Falta de compromisso com o cliente. O meu produto nunca chegou apesar das minhas reclamações.",
+        "metadados": {
+          "review_score": 1,
+          "order_status": "delivered",
+          "quantidade_pedidos": 1,
+          "ano_compra": 2017,
+          "status_entrega": "atrasada",
+          "atraso_dias": 6.0,
+          "quantidade_produtos": 1
+        },
+        "distancia": 0.29909205436706543
+      },
+      {
+        "review_id": "5cb8aa8877c576eeb29c4972daad0db3",
+        "documento": "Nota: 1\nCategorias: beleza_saude\nAno da compra: 2017\nEntrega: não entregue\nDiferença entrega-prevista (dias): não informado\nComentário: nem um pouco satisfeito pois compramos os produtos,não chegou na data prevista,estamos bastante chateados com o site,precisamos de uma resposta urgente de vocês?????????",
+        "metadados": {
+          "quantidade_produtos": 1,
+          "review_score": 1,
+          "order_status": "processing",
+          "status_entrega": "não entregue",
+          "quantidade_pedidos": 1,
+          "ano_compra": 2017
+        },
+        "distancia": 0.3017483949661255
+      },
+      {
+        "review_id": "e208695c5e2a976670986d7b2fa41acd",
+        "documento": "Nota: 1\nCategorias: beleza_saude\nAno da compra: 2017\nEntrega: não entregue\nDiferença entrega-prevista (dias): não informado\nComentário: ainda aquardando o produto não entregue. causando danos ao meu trabalho !!! lamentavel e \"cabe processo\"",
+        "metadados": {
+          "ano_compra": 2017,
+          "review_score": 1,
+          "quantidade_produtos": 1,
+          "order_status": "shipped",
+          "quantidade_pedidos": 1,
+          "status_entrega": "não entregue"
+        },
+        "distancia": 0.30621862411499023
+      },
+      {
+        "review_id": "b80b7e0b9bd06d088aa121ee2de80ab5",
+        "documento": "Nota: 1\nCategorias: informatica_acessorios\nAno da compra: 2017\nEntrega: atrasada\nDiferença entrega-prevista (dias): 20\nComentário: Não posso avaliar um produto que não chegou. Culpa, nesse caso, dos correios.",
+        "metadados": {
+          "atraso_dias": 20.0,
+          "status_entrega": "atrasada",
+          "quantidade_pedidos": 1,
+          "ano_compra": 2017,
+          "order_status": "delivered",
+          "review_score": 1,
+          "quantidade_produtos": 1
+        },
+        "distancia": 0.30681586265563965
+      },
+      {
+        "review_id": "1a9c18a18b0c077b1efd193d13736da5",
+        "documento": "Nota: 1\nCategorias: beleza_saude\nAno da compra: 2018\nEntrega: atrasada\nDiferença entrega-prevista (dias): 3\nComentário: meu produto não chegou!!!!!!!!",
+        "metadados": {
+          "ano_compra": 2018,
+          "quantidade_pedidos": 1,
+          "quantidade_produtos": 1,
+          "status_entrega": "atrasada",
+          "order_status": "delivered",
+          "atraso_dias": 3.0,
+          "review_score": 1
+        },
+        "distancia": 0.3071538805961609
+      }
+    ]
+  }
+]

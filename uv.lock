@@ -610,12 +610,20 @@ dependencies = [
 wheels = [
     { url = "https://files.pythonhosted.org/packages/4b/74/e4b8a077144f3a21fd693f91db06de25c932bc96fcd9ef0818d1fbbd1a60/cuda_bindings-13.5.1-cp314-cp314-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:47eb037d2f4091a35722978a0787513702cdffdcecf8646f4829331fdae029fb", size = 7458239, upload-time = "2026-12-08T01:03:41.759Z" },
     { url = "https://files.pythonhosted.org/packages/a2/d2/552682a6999bd5d9f0593e80a27bb8537315d902a43931362089f10a7388/cuda_bindings-13.5.1-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8a427799890c94b94ad919d9d752ada2228a33f939bb89314616219b07aee80d", size = 8428951, upload-time = "2026-12-08T01:03:43.982Z" },
+    { url = "https://files.pythonhosted.org/packages/50/5c/5381b228f6564b65ab1e312a60f03011f636e465deed73808939f8eeeb3e/cuda_bindings-13.5.1-cp314-cp314-win_amd64.whl", hash = "sha256:ea6086c34620b9f9db3c4cbefef2d8ae429b7f1b79c1f5910bb22d250d63bc13", size = 8606196, upload-time = "2026-12-08T01:03:46.52Z" },
+    { url = "https://files.pythonhosted.org/packages/f6/12/641d664b746f822821bc53019d0d24ce5db8eea6c9af4152115e6d6849ae/cuda_bindings-13.5.1-cp314-cp314-win_arm64.whl", hash = "sha256:0b1b81306a3eda6768aa5a1b1c19c61411db4df0e6aa81541a09d76b776e35d0", size = 7846891, upload-time = "2026-12-08T01:03:49.031Z" },
     { url = "https://files.pythonhosted.org/packages/0e/dd/b408f1875dd6e52ea41ffa5e66d4bb9ffe76bf16cb52715d0221a7c0572d/cuda_bindings-13.5.1-cp314-cp314t-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a8098605ab84560f97087c09e6fd82be707bb5bbab50e13cb0eabbf8450a7234", size = 7541400, upload-time = "2026-12-08T01:03:50.616Z" },
     { url = "https://files.pythonhosted.org/packages/4c/28/fed51df971d357df688f48acdb6204046d725deaefc5ed12099902636add/cuda_bindings-13.5.1-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:e8e4ca4cffdb596470160546341b269d93447337e2301eed0fd37cb7805bc924", size = 8323394, upload-time = "2026-12-08T01:03:52.808Z" },
+    { url = "https://files.pythonhosted.org/packages/b2/1b/82a79f7ff33f61de1a4c16af348c616bb40c280466bebb984323675db6eb/cuda_bindings-13.5.1-cp314-cp314t-win_amd64.whl", hash = "sha256:44df263b020cee2b4c74724201ad454c8b3abfb33aeb0a99a965d5e582228c89", size = 9738654, upload-time = "2026-12-08T01:03:54.766Z" },
+    { url = "https://files.pythonhosted.org/packages/00/b0/346f4e1d2692ce346e62f44288d97ffca3b1f7985d8cd4de34dbfffe43a1/cuda_bindings-13.5.1-cp314-cp314t-win_arm64.whl", hash = "sha256:030fa3058475592a89d39a3e1c1f266ea1fc76b23a8761ef4c12838099280f30", size = 7386018, upload-time = "2026-12-08T01:03:56.725Z" },
     { url = "https://files.pythonhosted.org/packages/2d/29/cf3b5026294e334f9be83bf6951153f85d4456dd47b39927133f6c49f9b9/cuda_bindings-13.5.1-cp315-cp315-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:cc17d3c18194558b8089fb4f548e2a7fed7c29cae3946fc0566d07f5da949560", size = 7465634, upload-time = "2026-12-08T01:03:58.509Z" },
     { url = "https://files.pythonhosted.org/packages/ac/aa/46fb3c400313536f332761b3e6614f8a18bbd1d946ba6e1538b5cb89a69e/cuda_bindings-13.5.1-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:5a3b958b521b97fd4cf86bd0f14d3529a2389b44cf68be021b0533ab142785a3", size = 8434333, upload-time = "2026-12-08T01:04:00.136Z" },
+    { url = "https://files.pythonhosted.org/packages/04/9b/13c630db92e477333b1d9405bd38a30ea7fc0737b10515d51b913796b0b4/cuda_bindings-13.5.1-cp315-cp315-win_amd64.whl", hash = "sha256:6d6e6895dbecd7d31c8a27529b83fb6898b4326d23730263f55442fb910eb560", size = 8606476, upload-time = "2026-12-08T01:04:02.515Z" },
+    { url = "https://files.pythonhosted.org/packages/c5/ef/86ea0762e11c206213764e0124575ded123a9c3ca6864e9a1ea86d830c1f/cuda_bindings-13.5.1-cp315-cp315-win_arm64.whl", hash = "sha256:e7275193cdbede19e8c79bffb9fb91e24d94732ed3dac5d167b4001a226c6901", size = 7853210, upload-time = "2026-12-08T01:04:04.574Z" },
     { url = "https://files.pythonhosted.org/packages/ba/31/ec125403a210ffa453972967e8d93641e97af4318c3130ecd6085b1dccea/cuda_bindings-13.5.1-cp315-cp315t-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:8eb2ee5a7949db8b03676aaee19f1c7a263cc75c3b7bfe95af52b4c3f5f2cc0b", size = 7562333, upload-time = "2026-12-08T01:04:06.306Z" },
     { url = "https://files.pythonhosted.org/packages/16/7b/776752da4659fe894df02420c925075fbb083e53e078afff93e1889c7679/cuda_bindings-13.5.1-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:27865083179fc13eb02b3ce9a4c8a6f24f1e55d91365b3a7919c69e5c20f61a3", size = 8358786, upload-time = "2026-12-08T01:04:08.06Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/d8/1b07a3ce174450636d23f1ca53531b2b4054dc4e1655dcb1675a5b6da7dd/cuda_bindings-13.5.1-cp315-cp315t-win_amd64.whl", hash = "sha256:efe96a2c6734a819ba4957468b595522f2c9bed29e367369df050a7cba6b3813", size = 9735178, upload-time = "2026-12-08T01:04:09.819Z" },
+    { url = "https://files.pythonhosted.org/packages/b9/a5/11e2ee2facf0f0acda80dd01d1a01479409ace0759cfc6e89f90f849ebc1/cuda_bindings-13.5.1-cp315-cp315t-win_arm64.whl", hash = "sha256:8927056505dc702720e9d7af8d729cb178d1207ac81696fa2e2d2eed4bb1547b", size = 7381883, upload-time = "2026-12-08T01:04:11.921Z" },
 ]
 
 [[package]]
@@ -1030,6 +1038,15 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/e4/06/b56dfa750b44e86157093bc8fca0ab81dccbf5260510de4eaf1cb69b5b99/importlib_resources-7.1.0.tar.gz", hash = "sha256:0722d4c6212489c530f2a145a34c0a7a3b4721bc96a15fada5930e2a0b760708", size = 44985, upload-time = "2026-04-12T16:36:09.232Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/8a/db/55a262f3606bebcae07cc14095338471ad7c0bbcaa37707e6f0ee49725b7/importlib_resources-7.1.0-py3-none-any.whl", hash = "sha256:1bd7b48b4088eddb2cd16382150bb515af0bd2c70128194392725f82ad2c96a1", size = 37232, upload-time = "2026-04-12T16:36:08.219Z" },
+]
+
+[[package]]
+name = "iniconfig"
+version = "2.3.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/01/e1/2069291243c926a2ff1cd706c7f3eeb9b62144bf60f77c9fb9ff2fb26bd3/iniconfig-2.3.1.tar.gz", hash = "sha256:67f4b9c50da0dedf52af349e7749a80a9057a5031199791b906c3bb3ae878960", size = 21209, upload-time = "2026-10-06T22:48:38.076Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl", hash = "sha256:9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7", size = 7552, upload-time = "2026-10-06T22:48:36.959Z" },
 ]
 
 [[package]]
@@ -1880,6 +1897,23 @@ wheels = [
 ]
 
 [[package]]
+name = "notebook"
+version = "7.7.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "jupyter-builder" },
+    { name = "jupyter-server" },
+    { name = "jupyterlab" },
+    { name = "jupyterlab-server" },
+    { name = "notebook-shim" },
+    { name = "tornado" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/7b/9f/ec80c46686bb47e0ac68a9335aa0b71cd8094525382d170ba5b5b021a0fe/notebook-7.7.0.tar.gz", hash = "sha256:1d513b067d791010419cf343582ce7cb6e45a1555fc9fc7786286ebe3e83cb73", size = 5637679, upload-time = "2026-12-14T17:10:25.387Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/59/c0/636a0f46f50277e10042f0e20a73c6e05123ffd0782ac256b5d1a5fa7739/notebook-7.7.0-py3-none-any.whl", hash = "sha256:57101923d0a2e5ab437b8debfecc4c9b5226e3b1b876c0fe7a35fc140e0043ef", size = 5676788, upload-time = "2026-12-14T17:10:20.422Z" },
+]
+
+[[package]]
 name = "notebook-shim"
 version = "0.2.4"
 source = { registry = "https://pypi.org/simple" }
@@ -1961,6 +1995,8 @@ source = { registry = "https://pypi.org/simple" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/81/dc/9a056ef9bd05c55ddaed3afce160702e4ce8303b9ec1b38066044c18dcd2/nvidia_cuda_cccl-13.3.5.0.6-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:6f30b8076b3e69951c459c94ae190bde51924b320076ebaec376d36848b4c76e", size = 4113650, upload-time = "2026-11-04T23:21:46.803Z" },
     { url = "https://files.pythonhosted.org/packages/a7/7e/4aa67cca14e0558b5a151a692f5ffe609930cdfc20d16c7a584de68424d4/nvidia_cuda_cccl-13.3.5.0.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:d5230098fa2df5021e1a00c0c4eee41797671a91119d31e892463e5ccf3ee326", size = 4113651, upload-time = "2026-11-04T23:21:54.262Z" },
+    { url = "https://files.pythonhosted.org/packages/6e/36/cda28cc973cc31c710d83256cc5b225922a04e3a361fa1a19c166206f805/nvidia_cuda_cccl-13.3.5.0.6-py3-none-win_amd64.whl", hash = "sha256:6e1f96b71d582171cebd9ae1d7ffbfc726e112a0a41aef77b9ead500aad7e0a2", size = 4113630, upload-time = "2026-11-04T23:34:33.947Z" },
+    { url = "https://files.pythonhosted.org/packages/05/97/d71b6887711e37f19fbb22b624f412fcf226188b194cc1df5c48d6c61f2d/nvidia_cuda_cccl-13.3.5.0.6-py3-none-win_arm64.whl", hash = "sha256:a729999ca75633c6e2c7f48804fa982e00d75e5416284d010fadf82646c1d854", size = 4120910, upload-time = "2026-11-04T23:39:29.265Z" },
 ]
 
 [[package]]
@@ -1970,6 +2006,7 @@ source = { registry = "https://pypi.org/simple" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/e1/ab/52414925ea803a5f86b994ae97d951e5943ed27a6f1da4a5c4ac09e308af/nvidia_cuda_cupti-13.2.86-py3-none-manylinux_2_25_aarch64.whl", hash = "sha256:d9a5c133f73fcb9013f3ada0da6fb54d4117618d81f3f5a0419417ea6ee829d4", size = 11760263, upload-time = "2026-07-16T09:35:34.643Z" },
     { url = "https://files.pythonhosted.org/packages/b4/76/a10d9fb5d9a0e46d5f95e5520bd1b2d8ad22a9c0a09d2f8c20c5ee842a96/nvidia_cuda_cupti-13.2.86-py3-none-manylinux_2_25_x86_64.whl", hash = "sha256:8fa29f15dd8336181f961764d9d95236fc6b931dd0c8fcf8cd70aab0c310b586", size = 11988600, upload-time = "2026-07-16T09:36:06.061Z" },
+    { url = "https://files.pythonhosted.org/packages/fd/7a/7dadeb6faa141c07e608d9ed1dcb355c97b11b42f61106e41937e10da643/nvidia_cuda_cupti-13.2.86-py3-none-win_amd64.whl", hash = "sha256:10837e2910753a7726c0243aa113e2bd65c0edee6f6f3e097db1757a8eac2c9e", size = 8175943, upload-time = "2026-07-16T10:00:42.314Z" },
 ]
 
 [[package]]
@@ -1979,6 +2016,7 @@ source = { registry = "https://pypi.org/simple" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/1e/39/c58835ec8392a91b8d7bad83760eafc3085f64788b722ec2b44a27b3ca3e/nvidia_cuda_nvrtc-13.2.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl", hash = "sha256:8111c5130e967b78222ea2124145f8efe9ce201b752b2579a2513100a53be1c5", size = 47018468, upload-time = "2026-07-16T09:40:35.085Z" },
     { url = "https://files.pythonhosted.org/packages/13/95/029e91026e1d378cba9fb2cdb62394bb15d06de7586bab73d76397df6b7f/nvidia_cuda_nvrtc-13.2.86-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:1e5d7b411a2eb83f5c71c98d58133a763fc9fa86a4241ee320c5c4782d9ad1fd", size = 44755454, upload-time = "2026-07-16T09:39:59.909Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/4e/2a19f2aa79ffc822c0d2be7c161fcac5a8b43aebd554c79ff982bb44071e/nvidia_cuda_nvrtc-13.2.86-py3-none-win_amd64.whl", hash = "sha256:bf070582c2d8b03f681cea8d34a9de900d808607deb813a826ecb3a585606f9a", size = 40818138, upload-time = "2026-07-16T10:02:27.876Z" },
 ]
 
 [[package]]
@@ -1988,6 +2026,7 @@ source = { registry = "https://pypi.org/simple" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/89/d4/fa981071e3d9f29158ca16c69ee617831cd6df4dd47024149c16eec717f8/nvidia_cuda_runtime-13.2.86-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:37844957894bfdecf90243568d21a2cb251b66106915b71459a23c8e6ef2da69", size = 2341433, upload-time = "2026-07-16T09:33:00.116Z" },
     { url = "https://files.pythonhosted.org/packages/70/c6/8f8c5e893d183082ea78f973aebc7ebc845ee219d68bddac73b0f62490fe/nvidia_cuda_runtime-13.2.86-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:3498247680dfddce31bad102af7e3e26fc795342a3cac64722bb0fa95e7f60f0", size = 2323576, upload-time = "2026-07-16T09:33:28.652Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/7f/0849696e8ea074fd6c30864a235ab232683c71cb8e6a88186d48fc62120f/nvidia_cuda_runtime-13.2.86-py3-none-win_amd64.whl", hash = "sha256:b26f5dd86e67f0eb404ae679185e1c49fe546fa9a47b32dee31312f65ccfe764", size = 3154679, upload-time = "2026-07-16T10:00:09.778Z" },
 ]
 
 [[package]]
@@ -2000,6 +2039,8 @@ dependencies = [
 wheels = [
     { url = "https://files.pythonhosted.org/packages/08/b2/e50ec98e7d746d194aafab84dfb5a49b29ba1934441ddc613833ea0bdac7/nvidia_cudnn_cu13-9.28.1.4-py3-none-manylinux_2_27_aarch64.whl", hash = "sha256:759b6a4919951ed8ec603dec97b96f6a6396c8269b95b3d345526e2471fb433d", size = 597008823, upload-time = "2026-11-06T21:49:26.555Z" },
     { url = "https://files.pythonhosted.org/packages/ef/6f/94535c450d44a68ef0b43d7a5e54c0e5ecda2ca3db7daec5d54c8d94e0d8/nvidia_cudnn_cu13-9.28.1.4-py3-none-manylinux_2_27_x86_64.whl", hash = "sha256:a54f205b1db1f2895d99f398754db1369816f0569dd459731f925635cf7b65ec", size = 516817937, upload-time = "2026-11-06T21:52:16.695Z" },
+    { url = "https://files.pythonhosted.org/packages/48/9c/26e6bdd31c97c389aa565b49c916be0dec17dd61dad6cd33fee286d1b946/nvidia_cudnn_cu13-9.28.1.4-py3-none-win_amd64.whl", hash = "sha256:73d874c6bd8a1c75ca040228f77c4e163efe9bab3b65bd85914e2b7334ac68ee", size = 407065099, upload-time = "2026-11-06T21:55:30.291Z" },
+    { url = "https://files.pythonhosted.org/packages/de/d9/54af2f4d84ce20ff563851ecb27ea36eadc911f7b9b6f624c4f9f05eb67c/nvidia_cudnn_cu13-9.28.1.4-py3-none-win_arm64.whl", hash = "sha256:2ad4c2092cc6c2069986898a2758f5501a2ad77ba6142f7c236fb8d765a6d6cf", size = 258520920, upload-time = "2026-11-06T21:53:45.379Z" },
 ]
 
 [[package]]
@@ -2012,6 +2053,7 @@ dependencies = [
 wheels = [
     { url = "https://files.pythonhosted.org/packages/07/8d/f650e6d527f9d22b5ded906c000eaebb037721c06d4ecd906df62f300979/nvidia_cufft-12.2.0.57-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:1ed438568ae1088ba2c25789d10205d4104b8b140b7bd942e39a787947a0fb74", size = 218244742, upload-time = "2026-07-16T09:47:08.76Z" },
     { url = "https://files.pythonhosted.org/packages/41/28/868ed0c6ade5e6a75b25166b3cf191f4a2ff58ad618c1e40befb776c97c5/nvidia_cufft-12.2.0.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:34da27fadf3979b0b042c43823f0530be8408b86df31ee0108e1ca0b621d4ef6", size = 218258101, upload-time = "2026-07-16T09:47:50.978Z" },
+    { url = "https://files.pythonhosted.org/packages/b2/48/4a943a66093ec0e9e077bf584462d35d9feed297a76078a78582841985f2/nvidia_cufft-12.2.0.57-py3-none-win_amd64.whl", hash = "sha256:89b78b2b60d6ca1fb7dab7d1a4af135d69d586d18a216ca84e51db5901cd41d0", size = 217463602, upload-time = "2026-07-16T10:06:13.575Z" },
 ]
 
 [[package]]
@@ -2035,6 +2077,7 @@ dependencies = [
 wheels = [
     { url = "https://files.pythonhosted.org/packages/60/df/9e6b603f1d64040ce3e076e9bce1b78e2d588d0aabc9783f351cecd861ab/nvidia_cusolver-12.2.0.11-py3-none-manylinux_2_27_aarch64.whl", hash = "sha256:8be097fca28de6be0990ab216ee9b804dd51077e1d1d83acf6c9850650bdc64d", size = 250383075, upload-time = "2026-07-16T09:50:16.355Z" },
     { url = "https://files.pythonhosted.org/packages/e4/a4/90f7ade9992190788658c3c285f196fdb9bcc3a5bb93a325c245121d22fd/nvidia_cusolver-12.2.0.11-py3-none-manylinux_2_27_x86_64.whl", hash = "sha256:fab5778f6769947389a1a6abc07e635576825a08c0ffc68c3ae7f1392c794b42", size = 227913465, upload-time = "2026-07-16T09:50:56.976Z" },
+    { url = "https://files.pythonhosted.org/packages/02/12/c5c52523ec7970b193837b79f4b892122c24dc5ee5a6b1fae26dae1a31ca/nvidia_cusolver-12.2.0.11-py3-none-win_amd64.whl", hash = "sha256:364511c9974ef1fcde2ca197caebfe0994ece2cb33bc27117eeb88b8cee5c46d", size = 217690140, upload-time = "2026-07-16T10:07:33.457Z" },
 ]
 
 [[package]]
@@ -2047,6 +2090,7 @@ dependencies = [
 wheels = [
     { url = "https://files.pythonhosted.org/packages/60/35/abbd278fb6d039fcfb5175efa10a21007a11878bec59920d84854b47d766/nvidia_cusparse-12.7.10.12-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:597eff2cd83e3ab1d1e3a0dce9c9c879d77cf64ec2659bfdb5af6a5d02e7aaa9", size = 169043093, upload-time = "2026-07-16T09:51:37.058Z" },
     { url = "https://files.pythonhosted.org/packages/bc/46/3a9700cc13f30c9279af9a862363535c814fa27597199b21fd93cad66237/nvidia_cusparse-12.7.10.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:25907c75e4db1581685f06f61cc6cdecc04611765516a52373e0a18ebd69fa00", size = 150999307, upload-time = "2026-07-16T09:52:17.727Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/28/355676e73dd07d1a41cc33904a8b4fbb22b6fe97662e5ec47c535fe7e9e3/nvidia_cusparse-12.7.10.12-py3-none-win_amd64.whl", hash = "sha256:6b1e82056a0865c5b4f5da6adbebb15244e9a2b8aeea0838a9cf725e16523c53", size = 149276551, upload-time = "2026-07-16T10:08:16.871Z" },
 ]
 
 [[package]]
@@ -2056,6 +2100,7 @@ source = { registry = "https://pypi.org/simple" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/06/e8/ac5f838daf0c563a1ee988a76f0184cf91c87f89fe41de4de297379e8e16/nvidia_cusparselt_cu13-0.8.1.post1-py3-none-manylinux2014_aarch64.whl", hash = "sha256:a09083b10c1290385107431c834d623580ff53df7dd5acd9b25f724e67fba8bf", size = 221051407, upload-time = "2026-10-21T18:26:07.391Z" },
     { url = "https://files.pythonhosted.org/packages/eb/4d/84149aecfc0cc3c448e09494ba1a71b1667f3dc4179c79834a3c708046aa/nvidia_cusparselt_cu13-0.8.1.post1-py3-none-manylinux2014_x86_64.whl", hash = "sha256:0dd8522d704f8181f5fa60b14e350495096bc53990749b7685e82262ac53b48c", size = 170148641, upload-time = "2026-10-21T18:26:41.087Z" },
+    { url = "https://files.pythonhosted.org/packages/b9/bd/c0841080fff5a356a16b553c3c2db2db50e69573add84ddf2f6bfccc1536/nvidia_cusparselt_cu13-0.8.1.post1-py3-none-win_amd64.whl", hash = "sha256:5b226f9048b1c3c0c91f11fb7733721b611ff5c4d77b7ee6c578ec12a238cfd9", size = 156885164, upload-time = "2026-10-21T18:27:12.665Z" },
 ]
 
 [[package]]
@@ -2074,6 +2119,8 @@ source = { registry = "https://pypi.org/simple" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b6/09/fe593f429d7ebd80c48f62c2f15b8d73020dff8323e7894aa6daec09653a/nvidia_nvjitlink-13.5.79-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl", hash = "sha256:a5921ccc7a3b110952e60bfac6b4886d296f526d51c07beeef7e51113651dcf0", size = 47296552, upload-time = "2026-12-07T17:12:23.274Z" },
     { url = "https://files.pythonhosted.org/packages/69/57/9be4751dc799ad3ef9a21b8da87a6885b309941b3e87e84123688b546efb/nvidia_nvjitlink-13.5.79-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:65e301e7ebdad11a93179582067b56fda847f6c180471d2078817ecd6c7fbfe9", size = 46357649, upload-time = "2026-12-07T17:12:14.046Z" },
+    { url = "https://files.pythonhosted.org/packages/8c/e0/386cbba6ed9cf24475c44c4e85275c5e3c07fdc7a398c5dc6468cacadb39/nvidia_nvjitlink-13.5.79-py3-none-win_amd64.whl", hash = "sha256:999db16f69b485ca0ce1c81fbdd28a308137662d8f6585790ab75b49510c83b8", size = 42267627, upload-time = "2026-12-07T17:17:07.146Z" },
+    { url = "https://files.pythonhosted.org/packages/9e/35/65a0a2bca25b4bc261d1a21b9212aa533dcb9a206b937b82fbb0ebf042f4/nvidia_nvjitlink-13.5.79-py3-none-win_arm64.whl", hash = "sha256:a534ef0c7cc0fc58f682468b30e18ee4b2f91a42df1fd7d10f317df6621a9d63", size = 38552753, upload-time = "2026-12-07T17:21:45.508Z" },
 ]
 
 [[package]]
@@ -2095,6 +2142,7 @@ source = { registry = "https://pypi.org/simple" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/49/ee/16bde09927e7ffacd50b117cd7d1dc764d145f03249fc41fdf6dfba3301f/nvidia_nvtx-13.2.86-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:968ce72baee2a01791c7d3254000eac81f24677b0b91c62d21b449a1f309c245", size = 153463, upload-time = "2026-07-16T09:41:23.242Z" },
     { url = "https://files.pythonhosted.org/packages/52/5f/74e2d29240de30a971d59ca20f4a3c4f2720cd49752809eeb4177d385c2c/nvidia_nvtx-13.2.86-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:1c6ae1be92fba569dd271f7b9b3056f99f5642726dc6c53d1b93ae4110c398fb", size = 154292, upload-time = "2026-07-16T09:40:53.791Z" },
+    { url = "https://files.pythonhosted.org/packages/df/b3/00239b7a93d2f44dabce1c2b5579d275e83678d6699727ec43de427523ac/nvidia_nvtx-13.2.86-py3-none-win_amd64.whl", hash = "sha256:7f3f430a87bb1e2db3371832d21a5c1efcf77bef7cacfd772fd71649e121cd58", size = 142533, upload-time = "2026-07-16T10:03:02.777Z" },
 ]
 
 [[package]]
@@ -2351,36 +2399,421 @@ wheels = [
 ]
 
 [[package]]
+name = "pluggy"
+version = "1.7.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/bf/db/7fc19e6f2dc92a966727031389fc2e08b558f0f25eb7403c1119ad4713cd/pluggy-1.7.0.tar.gz", hash = "sha256:d1eaa46ebb595891b860ab086b4d09c8588af65ebd4361b8e8f4bb8920b90ba8", size = 123304, upload-time = "2026-10-15T09:50:58.343Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl", hash = "sha256:7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec", size = 27082, upload-time = "2026-10-15T09:50:56.808Z" },
+]
+
+[[package]]
 name = "postech-2iast-fase4-voice-customer-intelligence-rag-grupo1"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "aiohappyeyeballs" },
+    { name = "aiohttp" },
+    { name = "aiohttp-retry" },
+    { name = "aiosignal" },
+    { name = "annotated-doc" },
+    { name = "annotated-types" },
+    { name = "anyio" },
+    { name = "argon2-cffi" },
+    { name = "argon2-cffi-bindings" },
+    { name = "arrow" },
+    { name = "asttokens" },
+    { name = "async-lru" },
+    { name = "attrs" },
+    { name = "babel" },
+    { name = "bcrypt" },
+    { name = "beautifulsoup4" },
+    { name = "build" },
+    { name = "certifi" },
+    { name = "cffi" },
+    { name = "charset-normalizer" },
     { name = "chromadb" },
+    { name = "click" },
+    { name = "cloudpickle" },
+    { name = "comm" },
+    { name = "cuda-bindings" },
+    { name = "cuda-pathfinder" },
+    { name = "cuda-toolkit" },
+    { name = "debugpy" },
+    { name = "defusedxml" },
+    { name = "durationpy" },
+    { name = "executing" },
+    { name = "fastjsonschema" },
+    { name = "filelock" },
+    { name = "flatbuffers" },
+    { name = "fqdn" },
+    { name = "frozenlist" },
+    { name = "fsspec" },
+    { name = "googleapis-common-protos" },
+    { name = "grpcio" },
+    { name = "h11" },
+    { name = "hf-xet" },
+    { name = "httpcore" },
+    { name = "httpcore2" },
+    { name = "httptools" },
+    { name = "httpx" },
+    { name = "httpx2" },
+    { name = "huggingface-hub" },
+    { name = "idna" },
+    { name = "importlib-resources" },
+    { name = "ipykernel" },
+    { name = "ipython" },
+    { name = "ipython-pygments-lexers" },
+    { name = "isoduration" },
+    { name = "jedi" },
+    { name = "jinja2" },
+    { name = "joblib" },
+    { name = "json5" },
+    { name = "jsonpointer" },
+    { name = "jsonschema" },
+    { name = "jsonschema-specifications" },
+    { name = "jupyter-builder" },
+    { name = "jupyter-client" },
+    { name = "jupyter-core" },
+    { name = "jupyter-events" },
+    { name = "jupyter-lsp" },
+    { name = "jupyter-server" },
+    { name = "jupyter-server-terminals" },
+    { name = "jupyterlab" },
+    { name = "jupyterlab-pygments" },
+    { name = "jupyterlab-server" },
     { name = "kagglehub" },
+    { name = "kagglesdk" },
+    { name = "kernels" },
+    { name = "kubernetes" },
+    { name = "lark" },
+    { name = "markdown-it-py" },
+    { name = "markupsafe" },
+    { name = "matplotlib-inline" },
+    { name = "mdurl" },
+    { name = "mistune" },
+    { name = "mmh3" },
+    { name = "mpmath" },
+    { name = "multidict" },
+    { name = "narwhals" },
+    { name = "nbclient" },
+    { name = "nbconvert" },
+    { name = "nbformat" },
+    { name = "nest-asyncio2" },
+    { name = "networkx" },
+    { name = "notebook" },
+    { name = "notebook-shim" },
+    { name = "numpy" },
+    { name = "nvidia-cublas" },
+    { name = "nvidia-cuda-cccl" },
+    { name = "nvidia-cuda-cupti" },
+    { name = "nvidia-cuda-nvrtc" },
+    { name = "nvidia-cuda-runtime" },
+    { name = "nvidia-cudnn-cu13" },
+    { name = "nvidia-cufft" },
+    { name = "nvidia-cufile" },
+    { name = "nvidia-cusolver" },
+    { name = "nvidia-cusparse" },
+    { name = "nvidia-cusparselt-cu13" },
+    { name = "nvidia-nccl-cu13" },
+    { name = "nvidia-nvjitlink" },
+    { name = "nvidia-nvshmem-cu13" },
+    { name = "nvidia-nvtx" },
+    { name = "oauthlib" },
+    { name = "onnxruntime" },
+    { name = "opentelemetry-api" },
+    { name = "opentelemetry-exporter-otlp-common" },
+    { name = "opentelemetry-exporter-otlp-proto-common" },
+    { name = "opentelemetry-exporter-otlp-proto-grpc" },
+    { name = "opentelemetry-proto" },
+    { name = "opentelemetry-sdk" },
+    { name = "opentelemetry-semantic-conventions" },
+    { name = "orjson" },
+    { name = "overrides" },
+    { name = "packaging" },
     { name = "pandas" },
+    { name = "pandocfilters" },
+    { name = "parso" },
+    { name = "pexpect" },
+    { name = "platformdirs" },
+    { name = "prometheus-client" },
+    { name = "prompt-toolkit" },
+    { name = "propcache" },
+    { name = "protobuf" },
+    { name = "psutil" },
+    { name = "ptyprocess" },
+    { name = "pure-eval" },
     { name = "pyarrow" },
+    { name = "pybase64" },
+    { name = "pycparser" },
+    { name = "pydantic" },
+    { name = "pydantic-core" },
+    { name = "pydantic-settings" },
+    { name = "pygments" },
+    { name = "pypika" },
+    { name = "pyproject-hooks" },
+    { name = "python-dateutil" },
+    { name = "python-dotenv" },
+    { name = "python-json-logger" },
+    { name = "pyyaml" },
+    { name = "pyzmq" },
+    { name = "referencing" },
+    { name = "regex" },
+    { name = "requests" },
+    { name = "requests-oauthlib" },
+    { name = "rfc3339-validator" },
+    { name = "rfc3986-validator" },
+    { name = "rfc3987-syntax" },
+    { name = "rich" },
+    { name = "rpds-py" },
+    { name = "safetensors" },
+    { name = "scikit-learn" },
+    { name = "scipy" },
+    { name = "send2trash" },
     { name = "sentence-transformers" },
+    { name = "setuptools" },
+    { name = "shellingham" },
+    { name = "six" },
+    { name = "soupsieve" },
+    { name = "stack-data" },
+    { name = "sympy" },
+    { name = "tenacity" },
+    { name = "terminado" },
+    { name = "threadpoolctl" },
+    { name = "tokenizers" },
+    { name = "tomlkit" },
+    { name = "torch" },
+    { name = "tornado" },
+    { name = "tqdm" },
+    { name = "traitlets" },
+    { name = "transformers" },
+    { name = "triton" },
+    { name = "truststore" },
+    { name = "turbohtml" },
+    { name = "typer" },
+    { name = "typing-extensions" },
+    { name = "typing-inspection" },
+    { name = "tzdata" },
+    { name = "uri-template" },
+    { name = "urllib3" },
+    { name = "uvicorn" },
+    { name = "uvloop" },
+    { name = "watchfiles" },
+    { name = "wcwidth" },
+    { name = "webcolors" },
+    { name = "websocket-client" },
+    { name = "websockets" },
+    { name = "yarl" },
 ]
 
 [package.dev-dependencies]
 dev = [
     { name = "ipykernel" },
     { name = "jupyterlab" },
+    { name = "pytest" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "chromadb", specifier = ">=1.5.9" },
-    { name = "kagglehub", specifier = ">=1.0.4" },
-    { name = "pandas", specifier = ">=3.1.2" },
-    { name = "pyarrow", specifier = ">=27.0.0" },
-    { name = "sentence-transformers", specifier = ">=6.3.0" },
+    { name = "aiohappyeyeballs", specifier = "==2.7.1" },
+    { name = "aiohttp", specifier = "==3.14.5" },
+    { name = "aiohttp-retry", specifier = "==2.9.1" },
+    { name = "aiosignal", specifier = "==1.4.0" },
+    { name = "annotated-doc", specifier = "==0.0.7" },
+    { name = "annotated-types", specifier = "==0.8.0" },
+    { name = "anyio", specifier = "==4.16.0" },
+    { name = "argon2-cffi", specifier = "==25.1.0" },
+    { name = "argon2-cffi-bindings", specifier = "==26.2.0" },
+    { name = "arrow", specifier = "==1.4.0" },
+    { name = "asttokens", specifier = "==3.0.2" },
+    { name = "async-lru", specifier = "==2.5.0" },
+    { name = "attrs", specifier = "==26.1.0" },
+    { name = "babel", specifier = "==2.19.0" },
+    { name = "bcrypt", specifier = "==5.1.0" },
+    { name = "beautifulsoup4", specifier = "==4.15.0" },
+    { name = "build", specifier = "==1.6.1" },
+    { name = "certifi", specifier = "==2026.11.20" },
+    { name = "cffi", specifier = "==2.1.1" },
+    { name = "charset-normalizer", specifier = "==3.5.3" },
+    { name = "chromadb", specifier = "==1.5.9" },
+    { name = "click", specifier = "==8.5.1" },
+    { name = "cloudpickle", specifier = "==3.1.3" },
+    { name = "comm", specifier = "==0.2.3" },
+    { name = "cuda-bindings", specifier = "==13.5.1" },
+    { name = "cuda-pathfinder", specifier = "==1.10.2" },
+    { name = "cuda-toolkit", specifier = "==13.2.2" },
+    { name = "debugpy", specifier = "==1.8.23" },
+    { name = "defusedxml", specifier = "==0.7.1" },
+    { name = "durationpy", specifier = "==0.12" },
+    { name = "executing", specifier = "==2.3.0" },
+    { name = "fastjsonschema", specifier = "==2.22.3" },
+    { name = "filelock", specifier = "==4.7.0" },
+    { name = "flatbuffers", specifier = "==26.12.11" },
+    { name = "fqdn", specifier = "==1.6.0" },
+    { name = "frozenlist", specifier = "==1.8.0" },
+    { name = "fsspec", specifier = "==2026.9.0" },
+    { name = "googleapis-common-protos", specifier = "==1.76.0" },
+    { name = "grpcio", specifier = "==1.86.1" },
+    { name = "h11", specifier = "==0.16.0" },
+    { name = "hf-xet", specifier = "==1.8.2" },
+    { name = "httpcore", specifier = "==1.0.9" },
+    { name = "httpcore2", specifier = "==2.18.2" },
+    { name = "httptools", specifier = "==0.9.0" },
+    { name = "httpx", specifier = "==0.29.0" },
+    { name = "httpx2", specifier = "==2.18.2" },
+    { name = "huggingface-hub", specifier = "==2.8.0" },
+    { name = "idna", specifier = "==3.22" },
+    { name = "importlib-resources", specifier = "==7.1.0" },
+    { name = "ipykernel", specifier = "==7.4.0" },
+    { name = "ipython", specifier = "==9.19.1" },
+    { name = "ipython-pygments-lexers", specifier = "==1.2.0" },
+    { name = "isoduration", specifier = "==20.11.0" },
+    { name = "jedi", specifier = "==0.20.2" },
+    { name = "jinja2", specifier = "==3.1.6" },
+    { name = "joblib", specifier = "==1.6.0" },
+    { name = "json5", specifier = "==0.17.3" },
+    { name = "jsonpointer", specifier = "==3.13" },
+    { name = "jsonschema", specifier = "==4.26.0" },
+    { name = "jsonschema-specifications", specifier = "==2025.9.1" },
+    { name = "jupyter-builder", specifier = "==1.4.0" },
+    { name = "jupyter-client", specifier = "==8.10.0" },
+    { name = "jupyter-core", specifier = "==5.9.1" },
+    { name = "jupyter-events", specifier = "==0.12.1" },
+    { name = "jupyter-lsp", specifier = "==2.3.1" },
+    { name = "jupyter-server", specifier = "==2.21.3" },
+    { name = "jupyter-server-terminals", specifier = "==0.5.4" },
+    { name = "jupyterlab", specifier = "==4.7.0" },
+    { name = "jupyterlab-pygments", specifier = "==0.3.0" },
+    { name = "jupyterlab-server", specifier = "==2.29.0" },
+    { name = "kagglehub", specifier = "==1.0.4" },
+    { name = "kagglesdk", specifier = "==0.1.40" },
+    { name = "kernels", specifier = "==0.19.3" },
+    { name = "kubernetes", specifier = "==37.0.3" },
+    { name = "lark", specifier = "==1.3.1" },
+    { name = "markdown-it-py", specifier = "==4.4.0" },
+    { name = "markupsafe", specifier = "==3.0.4" },
+    { name = "matplotlib-inline", specifier = "==0.2.2" },
+    { name = "mdurl", specifier = "==0.1.2" },
+    { name = "mistune", specifier = "==3.4.0" },
+    { name = "mmh3", specifier = "==5.3.2" },
+    { name = "mpmath", specifier = "==1.3.0" },
+    { name = "multidict", specifier = "==7.3.0" },
+    { name = "narwhals", specifier = "==2.31.0" },
+    { name = "nbclient", specifier = "==0.11.0" },
+    { name = "nbconvert", specifier = "==7.18.0" },
+    { name = "nbformat", specifier = "==5.11.1" },
+    { name = "nest-asyncio2", specifier = "==1.7.4" },
+    { name = "networkx", specifier = "==3.7" },
+    { name = "notebook", specifier = "==7.7.0" },
+    { name = "notebook-shim", specifier = "==0.2.4" },
+    { name = "numpy", specifier = "==2.5.5" },
+    { name = "nvidia-cublas", specifier = "==13.4.3.11" },
+    { name = "nvidia-cuda-cccl", specifier = "==13.3.5.0.6" },
+    { name = "nvidia-cuda-cupti", specifier = "==13.2.86" },
+    { name = "nvidia-cuda-nvrtc", specifier = "==13.2.86" },
+    { name = "nvidia-cuda-runtime", specifier = "==13.2.86" },
+    { name = "nvidia-cudnn-cu13", specifier = "==9.28.1.4" },
+    { name = "nvidia-cufft", specifier = "==12.2.0.57" },
+    { name = "nvidia-cufile", specifier = "==1.17.1.22" },
+    { name = "nvidia-cusolver", specifier = "==12.2.0.11" },
+    { name = "nvidia-cusparse", specifier = "==12.7.10.12" },
+    { name = "nvidia-cusparselt-cu13", specifier = "==0.8.1.post1" },
+    { name = "nvidia-nccl-cu13", specifier = "==2.32.3" },
+    { name = "nvidia-nvjitlink", specifier = "==13.5.79" },
+    { name = "nvidia-nvshmem-cu13", specifier = "==3.8.0" },
+    { name = "nvidia-nvtx", specifier = "==13.2.86" },
+    { name = "oauthlib", specifier = "==4.0.1" },
+    { name = "onnxruntime", specifier = "==1.32.0" },
+    { name = "opentelemetry-api", specifier = "==1.46.2" },
+    { name = "opentelemetry-exporter-otlp-common", specifier = "==0.67b2" },
+    { name = "opentelemetry-exporter-otlp-proto-common", specifier = "==1.46.2" },
+    { name = "opentelemetry-exporter-otlp-proto-grpc", specifier = "==1.46.2" },
+    { name = "opentelemetry-proto", specifier = "==1.46.2" },
+    { name = "opentelemetry-sdk", specifier = "==1.46.2" },
+    { name = "opentelemetry-semantic-conventions", specifier = "==0.67b2" },
+    { name = "orjson", specifier = "==3.13.0" },
+    { name = "overrides", specifier = "==7.7.0" },
+    { name = "packaging", specifier = "==26.4" },
+    { name = "pandas", specifier = "==3.1.2" },
+    { name = "pandocfilters", specifier = "==1.5.1" },
+    { name = "parso", specifier = "==0.8.8" },
+    { name = "pexpect", specifier = "==4.9.0" },
+    { name = "platformdirs", specifier = "==4.16.0" },
+    { name = "prometheus-client", specifier = "==0.27.0" },
+    { name = "prompt-toolkit", specifier = "==3.0.53" },
+    { name = "propcache", specifier = "==0.5.4" },
+    { name = "protobuf", specifier = "==7.37.1" },
+    { name = "psutil", specifier = "==7.2.2" },
+    { name = "ptyprocess", specifier = "==0.7.0" },
+    { name = "pure-eval", specifier = "==0.2.4" },
+    { name = "pyarrow", specifier = "==27.0.0" },
+    { name = "pybase64", specifier = "==1.5.4" },
+    { name = "pycparser", specifier = "==3.12" },
+    { name = "pydantic", specifier = "==2.14.4" },
+    { name = "pydantic-core", specifier = "==2.50.5" },
+    { name = "pydantic-settings", specifier = "==2.16.4" },
+    { name = "pygments", specifier = "==2.21.1" },
+    { name = "pypika", specifier = "==0.51.1" },
+    { name = "pyproject-hooks", specifier = "==1.3.3" },
+    { name = "python-dateutil", specifier = "==4.0.0" },
+    { name = "python-dotenv", specifier = "==1.2.5" },
+    { name = "python-json-logger", specifier = "==4.2.0" },
+    { name = "pyyaml", specifier = "==6.0.5" },
+    { name = "pyzmq", specifier = "==27.3.0" },
+    { name = "referencing", specifier = "==0.37.0" },
+    { name = "regex", specifier = "==2026.12.28" },
+    { name = "requests", specifier = "==2.34.2" },
+    { name = "requests-oauthlib", specifier = "==2.0.0" },
+    { name = "rfc3339-validator", specifier = "==0.1.4" },
+    { name = "rfc3986-validator", specifier = "==0.1.1" },
+    { name = "rfc3987-syntax", specifier = "==1.1.0" },
+    { name = "rich", specifier = "==15.0.0" },
+    { name = "rpds-py", specifier = "==2026.12.2" },
+    { name = "safetensors", specifier = "==0.8.0" },
+    { name = "scikit-learn", specifier = "==1.10.0" },
+    { name = "scipy", specifier = "==1.18.1" },
+    { name = "send2trash", specifier = "==2.2.0" },
+    { name = "sentence-transformers", specifier = "==6.3.0" },
+    { name = "setuptools", specifier = "==84.2.1" },
+    { name = "shellingham", specifier = "==1.5.4" },
+    { name = "six", specifier = "==1.17.0" },
+    { name = "soupsieve", specifier = "==4.1.6" },
+    { name = "stack-data", specifier = "==0.6.3" },
+    { name = "sympy", specifier = "==1.14.0" },
+    { name = "tenacity", specifier = "==9.2.1" },
+    { name = "terminado", specifier = "==0.19.0" },
+    { name = "threadpoolctl", specifier = "==3.8.0" },
+    { name = "tokenizers", specifier = "==0.23.3" },
+    { name = "tomlkit", specifier = "==0.15.3" },
+    { name = "torch", specifier = "==2.16.0" },
+    { name = "tornado", specifier = "==6.6.2" },
+    { name = "tqdm", specifier = "==4.70.2" },
+    { name = "traitlets", specifier = "==5.16.1" },
+    { name = "transformers", specifier = "==5.27.1" },
+    { name = "triton", specifier = "==3.9.0" },
+    { name = "truststore", specifier = "==0.10.5" },
+    { name = "turbohtml", specifier = "==1.18.2" },
+    { name = "typer", specifier = "==0.30.1" },
+    { name = "typing-extensions", specifier = "==4.16.0" },
+    { name = "typing-inspection", specifier = "==0.4.5" },
+    { name = "tzdata", specifier = "==2026.6" },
+    { name = "uri-template", specifier = "==1.3.0" },
+    { name = "urllib3", specifier = "==2.8.1" },
+    { name = "uvicorn", specifier = "==0.58.0" },
+    { name = "uvloop", specifier = "==0.24.0" },
+    { name = "watchfiles", specifier = "==1.3.0" },
+    { name = "wcwidth", specifier = "==0.9.6" },
+    { name = "webcolors", specifier = "==26.12.0" },
+    { name = "websocket-client", specifier = "==1.9.2" },
+    { name = "websockets", specifier = "==17.4" },
+    { name = "yarl", specifier = "==1.25.1" },
 ]
 
 [package.metadata.requires-dev]
 dev = [
     { name = "ipykernel", specifier = ">=7.4.0" },
     { name = "jupyterlab", specifier = ">=4.7.0" },
+    { name = "pytest", specifier = ">=9.2.0" },
 ]
 
 [[package]]
@@ -2804,6 +3237,22 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/6d/5d/f2ddeef4a855a102aaae5e97826a0260007522ab504421b75addfdb1517c/pyproject_hooks-1.3.3.tar.gz", hash = "sha256:defda19b854fa0d3bd4f76ea4ddcba8abd7dcfcdd585a6690ade050744fc5f43", size = 21013, upload-time = "2026-09-16T08:58:03.999Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/85/11/044d1ae1b4ec0d7af88ee5bc91e081be1022533032b906a7bdabdbb60977/pyproject_hooks-1.3.3-py3-none-any.whl", hash = "sha256:5fc53fdac9f7bd63fbcdc868fb5f90b4784d78a53a3d3388cd738b807441a20b", size = 10724, upload-time = "2026-09-16T08:58:02.96Z" },
+]
+
+[[package]]
+name = "pytest"
+version = "9.2.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+    { name = "iniconfig" },
+    { name = "packaging" },
+    { name = "pluggy" },
+    { name = "pygments" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/79/42/bb4641652e58dedeac2ec51abc1f8cae4fee4ec63899a0999016229a0f2a/pytest-9.2.0.tar.gz", hash = "sha256:97c4f3b1f3c7414aa36465e09b8220f1d03627993bd51b1282e193753c80557b", size = 1797555, upload-time = "2026-10-27T21:30:20.728Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/51/39/1f5d8c8877a0fa327db959c19341d4be61660de1ab6b7391f9eb805bcd67/pytest-9.2.0-py3-none-any.whl", hash = "sha256:07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588", size = 411776, upload-time = "2026-10-27T21:30:19.131Z" },
 ]
 
 [[package]]

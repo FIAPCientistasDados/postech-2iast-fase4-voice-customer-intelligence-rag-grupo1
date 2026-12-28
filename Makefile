@@ -18,8 +18,19 @@ review:
 vetorial:
 	$(PY) -m src.indexing.baixar_vetorial
 
+rag:
+	$(PY) -m src.rag.avaliar_buscas
+
+topk:
+	$(PY) -m src.rag.comparar_topk
+
+
 
 # Testes
+
 test_review:
 	$(PY) -m pytest tests/test_preparar_reviews.py -v
+
+test_geracao:
+	$(PY) -m pytest tests/test_geracao.py -v
 
